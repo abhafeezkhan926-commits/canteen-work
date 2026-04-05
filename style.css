@@ -1,0 +1,47 @@
+body {
+  font-family: Arial;
+  background: linear-gradient(to right, #dfe9f3, #ffffff);
+  padding: 20px;
+}
+
+h2 {
+  text-align: center;
+}
+
+.item {
+  background: white;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+button {
+  padding: 6px 10px;
+  margin-left: 5px;
+  border: none;
+  background: #00b894;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #019875;
+}
+
+.delete {
+  background: red;
+}
+
+input {
+  width: 50px;
+  margin-left: 10px;
+}
+
+#order {
+  background: #fff;
+  padding: 10px;
+  border-radius: 10px;
+  margin-top: 10px;
+}
